@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBI</title>
+</head>
+<body>
+    <h1>IGREJA BATISTA IMPERIAL</h1>
+    <h2>Login</h2>
+        <label for="username">Usuário:</label>
+        <input type="text" id="username" name="username" required>
+        <br><br>
+        <label for="password">Senha:</label>
+        <input type="password" id="password" name="password" required>
+        <br><br>
+        <input type="button" value="Entrar" onclick="teste()">
+    <script>
+        function teste() {
+            var username = document.getElementById("username").value;
+            var password = document.getElementById("password").value;
+
+            /*if (username === "adm" && password === "1234") {
+                window.location.href = "http://127.0.0.1:5500/aula%2012/ex010.html"
+            } else {
+                alert("Usuário ou senha incorretos.");
+            }*/
+
+            switch (username) {
+                case "adm":
+                    if (password == "1234") {
+                        window.location.href = "http://127.0.0.1:5500/aula%2012/ex010.html"
+                    } else {
+                        alert("Usuário ou senha incorretos.");
+                    }
+                    break
+                case "user1":
+                    if (password == "12345") {
+                        window.location.href = "http://127.0.0.1:5500/aula%2012/ex010.html"
+                    } else {
+                        alert("Usuário ou senha incorretos.");
+                    }
+                    break
+                case "user2":
+                    if (password == "123456") {
+                        window.location.href = "http://127.0.0.1:5500/aula%2012/ex010.html"
+                    } else {
+                        alert("Usuário ou senha incorretos.");
+                    }
+                    break
+                default:
+                    alert("Usuário ou senha incorretos.");
+                    break;
+            }
+        }
+    </script>
+</body>
+</html>

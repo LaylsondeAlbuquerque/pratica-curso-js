@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabuada</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>
+            Tabuada de Multiplicação
+        </h1>
+    </header>
+
+    <section>
+        <div id="form">
+            <p>Qual o número que você quer a tabuada: <input id='numero' type="number" value="número"></p>
+            <input type="button" value="Gerar Tabuada" id="gr" onclick="gerar()">
+        </div>
+        <div id="res">
+            <select size="11" name="tb" id="tabela" onchange="mostrar()">
+                <option value="">Digite um  número.</option>
+             
+            </select>
+            <p id="mostrador"></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Your Company Name</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

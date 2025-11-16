@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #9b55db;
+            font-family: Arial, sans-serif;
+            color: #d6e96e;
+            text-align: center;
+            padding: 50px;
+            font-size: 20pt;
+        }
+    </style>
+</head>
+<body>
+    
+
+    <script>
+        
+        var confirmação = window.conficfxrm('Você deseja informar seu CPF?');
+        if (confirmação) {
+            var cpf = window.prompt('Digite seu CPF: ');
+        } else {
+            window.alert('Infelizmente, você não pode continuar.');
+            window.alert('Você será redirecionado para o Google.');
+            window.location.href = 'https://www.google.com';
+        }
+            var ncpf = cpf.replace(/\D/g, ''); 
+        
+            var cpfFormatado = ncpf.replace(/(\d{3})(\d{3})(\d{3})(\d{2})/, '$1.$2.$3-$4');
+        
+            
+            if (ncpf.length !== 11){
+                window.alert('CPF inválido. O CPF deve conter 11 dígitos.');
+                window.alert('Você será redirecionado para o Google.');
+                window.location.href = 'https://www.google.com';
+            } else {
+                    if (/^(\d)\1{10}$/.test(ncpf)){
+                        window.alert('CPF inválido. o CPF não pode ter todos os dígitos iguais.');
+                        window.alert('Você será redirecionado para o Google.');
+                        window.location.href = 'https://www.google.com';
+                        } else { 
+                        window.alert('CPF válido.')
+                        document.write(`Seu CPF é ${cpfFormatado}`);
+                    }
+            }
+            
+    </script>
+</body>
+</html>

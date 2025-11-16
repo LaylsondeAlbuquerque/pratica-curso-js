@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeiros Passos com Dom</title>
+    <style>
+        body {
+            background-color: #8545c2;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            color: #f7eb84;
+        }
+        p {
+            color: black;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        div {
+            background-color: #e0e0e0;
+            color: #8545c2;
+            font-weight: bold;
+            text-align: center;
+            padding: 10px;
+            border-radius: 5px;
+            width: 100px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Iniciando estudos Dom</h1>
+    <p class = 'test'>Aqui vai o resultado</p>
+    <p id = 'test2'>Aprendendo a usar o <strong>DOM</strong> em JavaScript</p>
+    <div>Clique aqui</div>
+
+    <script>
+        var a = window.document.querySelector('p#test2');
+        a.innerHTML = 'Olá, <strong>mundo</strong>!';
+        var b = window.document.querySelector('p.test');
+        b.innerHTML = 'Cuidado com os nomes dos Ids e das classes!';
+    </script>
+</body>
+</html>
