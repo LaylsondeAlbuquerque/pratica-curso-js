@@ -20,7 +20,7 @@ Aqui está um índice de todas as aulas e projetos contidos neste repositório.
 
 * [Aula 04: Arquivo HTML Básico e Primeiros Comandos JS](./exercicios/aula_04-arquivo_HTML_básico/)
 * [Aula 06: Scripts no HTML, Variáveis e Condicionais](./exercicios/aula_06-script_no_HTML-if_else/)
-* [Aula 09: Introdução ao DOM](./exercicios/aula_09-introducao_ao_DOM/)
+* [Aula 09: Introdução ao DOM](./exercicios/aula_09-introdução_ao_DOM/)
 * [Aula 10: Eventos DOM (Mouse e Teclado)](./exercicios/aula_10-eventos_DOM/)
 * [Aula 11: Verificador de Multa e Introdução ao Node.js](./exercicios/aula_11-verificador_multa/)
 * [Aula 12: Estruturas Condicionais (if/else e switch)](./exercicios/aula_12-if_e_switch/)
@@ -31,7 +31,7 @@ Aqui está um índice de todas as aulas e projetos contidos neste repositório.
 * [Aula 17: Estrutura de Repetição (for)](./exercicios/aula_17-contador_1_a_10/)
 * [Aula 18: Contador com Passo (Crescente e Decrescente)](./exercicios/aula_18-contador_com_passo/)
 * [Aula 19: Gerador de Tabuada com `<select>`](./exercicios/aula_19-tabuada/)
-* [Aula 20: Introdução a Arrays e Login Básico](./exercicios/aula_20-cadastro_introucao_array/)
+* [Aula 20: Introdução a Arrays e Login Básico](./exercicios/aula_20-cadastro_introducao_array/)
 * [Aula 21: Funções, Function Expressions e Recursividade](./exercicios/aula_21-fucoes/)
 * [Aula 22: Desafio - Analisador de Números](./exercicios/aula_22-analisador_de_numeros/)
 * [Aula 23: Final - Introdução a Objetos e `this`](./exercicios/aula_23-final/)
@@ -68,10 +68,10 @@ Este repositório cobre os seguintes pilares do JavaScript:
 
 1.  Clone este repositório:
     ```bash
-    git clone [URL-DO-SEU-REPOSITORIO]
+    git clone https://github.com/LaylsondeAlbuquerque/pratica-curso-js.git
     ```
 2.  Navegue até a pasta de um exercício de seu interesse:
     ```bash
-    cd exercicios/aula_22-analisador_de_numeros/
+    cd pratica-curso-js/exercicios/aula_22-analisador_de_numeros/
     ```
 3.  Abra o arquivo `index.html` no seu navegador (para projetos DOM) ou execute o script `.js` com o Node (para aulas de lógica, conforme indicado no README de cada pasta).
